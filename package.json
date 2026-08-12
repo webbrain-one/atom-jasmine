@@ -15,4 +15,15 @@
   "bugs": {
     "url": "https://github.com/zacharytamas/atom-jasmine/issues"
   }
+  "settings": {
+    "jasmine": {
+      "properties": {
+        "quotes": {
+          "type": "string",
+          "default": "double",
+          "description": "The default quote character for Jasmine snippets."
+        }
+      }
+    }
+  }
 }
